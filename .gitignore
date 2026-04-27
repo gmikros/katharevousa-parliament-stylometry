@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Data and outputs (never commit the parliamentary corpus or derived data
+# files; the README explains how to obtain the corpus from the Hellenic
+# Parliament's Historical Archive)
+data/
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.docx
+!docs/*.md
+
+# Backups produced by the update_kv_index.py utility
+Data_pre_kv14_*.xlsx
+
+# Cached NLP models (these are large; users download them with the
+# spacy/stanza commands documented in the README)
+**/spacy_models/
+**/stanza_models/
+**/.cache/
+
+# Secrets -- never commit
+.env
+.env.*
+*.key
+secrets.toml
+
+# Internal sanitisation script (used only when first preparing this repo)
+_sanitize_and_copy.py

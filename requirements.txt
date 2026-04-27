@@ -1,0 +1,32 @@
+# Core scientific stack
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+scipy>=1.13,<2.0
+statsmodels>=0.14,<1.0
+scikit-learn>=1.5,<2.0
+matplotlib>=3.8,<4.0
+
+# NLP -- both pipelines used by the hybrid
+spacy>=3.7,<4.0
+stanza>=1.10,<2.0
+# Note: spaCy and Stanza models are downloaded separately, see README.
+
+# BERTopic stack
+bertopic>=0.16,<1.0
+sentence-transformers>=3.0,<6.0
+umap-learn>=0.5,<1.0
+hdbscan>=0.8,<1.0
+
+# Lexical diversity (TTR / MTLD / HD-D / MATTR)
+lexical-diversity>=0.1.1
+
+# Optional spaCy add-on used by the stylometric extractor (readability,
+# dependency-distance metrics)
+textdescriptives>=2.0,<4.0
+
+# Office-document I/O
+openpyxl>=3.1,<4.0
+python-docx>=1.1,<2.0
+
+# OpenAI client (sentiment/emotion + topic labels)
+openai>=1.50,<3.0
