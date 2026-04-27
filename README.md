@@ -8,7 +8,7 @@
   ).
 -->
 
-[![DOI](https://img.shields.io/badge/DOI-pending--Zenodo--release-lightgrey)](https://zenodo.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19827528.svg)](https://doi.org/10.5281/zenodo.19827528)
 
 Code accompanying:
 
@@ -199,7 +199,7 @@ If you cite this work in a paper, we ask that you cite **both** the software
 ```
 Mikros, G., and Fitsilis, F. (2026). Computational Stylistics of Post-Junta
 Greek Parliamentary Questions: Analysis Pipeline (v0.1.0). Zenodo.
-https://doi.org/10.5281/zenodo.PLACEHOLDER
+https://doi.org/10.5281/zenodo.19827528
 
 Mikros, G., and Fitsilis, F. (forthcoming). Computational Stylistics of
 Post-Junta Greek Parliamentary Questions: Katharevousa, Party Style, and
@@ -209,7 +209,7 @@ Democratic Reconstruction (1976-1977). Digital Scholarship in the Humanities.
 The Zenodo DOI is minted automatically the first time a release is published
 on GitHub with the [Zenodo-GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 enabled. Until that release is created, the DOI in this README and in
-`CITATION.cff` is a literal placeholder (`10.5281/zenodo.PLACEHOLDER`); see
+`CITATION.cff` is a literal placeholder (`10.5281/zenodo.19827528`); see
 the *Releases and DOIs* section below for the one-time setup.
 
 ## Releases and DOIs

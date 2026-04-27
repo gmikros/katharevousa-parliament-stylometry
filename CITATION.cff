@@ -53,7 +53,7 @@ identifiers:
   # release has been archived by Zenodo (see README, "Citing this software"),
   # then replace the value (e.g. 10.5281/zenodo.0000000) and push.
   - type: doi
-    value: "10.5281/zenodo.PLACEHOLDER"
+    value: "10.5281/zenodo.19827528"
     description: >-
       Zenodo concept DOI (always resolves to the latest archived version)
 preferred-citation:
