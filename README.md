@@ -1,5 +1,15 @@
 # Computational Stylistics of Post-Junta Greek Parliamentary Questions
 
+<!--
+  Once Zenodo has minted a DOI for this repository, replace the line below
+  with the badge produced at https://zenodo.org/account/settings/github/
+  (it looks like:
+     [![DOI](https://zenodo.org/badge/<repo-id>.svg)](https://doi.org/10.5281/zenodo.<id>)
+  ).
+-->
+
+[![DOI](https://img.shields.io/badge/DOI-pending--Zenodo--release-lightgrey)](https://zenodo.org/)
+
 Code accompanying:
 
 > Mikros, G., and Fitsilis, F. (forthcoming) "Computational Stylistics of Post-Junta
@@ -177,10 +187,53 @@ names to historical party registers) at 99.7% accuracy against known cases,
 with manual review of uncertain matches. See the AI Disclosure Statement of
 the paper.
 
-## Cite this code
+## Citing this software
 
-If you use this code in your own work, please cite the paper above. A formal
-Zenodo deposit with a stable DOI will be added once the paper is published.
+This repository ships with a `CITATION.cff` file. GitHub uses it to render a
+"Cite this repository" widget at the top right of the project page; many
+reference managers also read the file directly.
+
+If you cite this work in a paper, we ask that you cite **both** the software
+(this repository, via its Zenodo DOI) and the manuscript itself.
+
+```
+Mikros, G., and Fitsilis, F. (2026). Computational Stylistics of Post-Junta
+Greek Parliamentary Questions: Analysis Pipeline (v0.1.0). Zenodo.
+https://doi.org/10.5281/zenodo.PLACEHOLDER
+
+Mikros, G., and Fitsilis, F. (forthcoming). Computational Stylistics of
+Post-Junta Greek Parliamentary Questions: Katharevousa, Party Style, and
+Democratic Reconstruction (1976-1977). Digital Scholarship in the Humanities.
+```
+
+The Zenodo DOI is minted automatically the first time a release is published
+on GitHub with the [Zenodo-GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
+enabled. Until that release is created, the DOI in this README and in
+`CITATION.cff` is a literal placeholder (`10.5281/zenodo.PLACEHOLDER`); see
+the *Releases and DOIs* section below for the one-time setup.
+
+## Releases and DOIs
+
+The repository is configured for the standard Zenodo workflow:
+
+1. **One-time Zenodo activation.** Sign in at [zenodo.org/account/settings/github/](https://zenodo.org/account/settings/github/)
+   with the GitHub account that owns this repository, locate
+   `katharevousa-parliament-stylometry` in the list, and toggle it ON. This
+   tells Zenodo to listen for GitHub releases and archive each one.
+2. **Create a GitHub release.** On
+   [github.com/gmikros/katharevousa-parliament-stylometry/releases/new](https://github.com/gmikros/katharevousa-parliament-stylometry/releases/new),
+   tag the release `v0.1.0` (matching the value in `CITATION.cff`), use the
+   v0.1.0 entry in `CHANGELOG.md` as the release notes, and click **Publish
+   release**. Zenodo archives the release within roughly a minute and mints
+   a permanent DOI.
+3. **Update the placeholder DOIs.** Once Zenodo shows the minted DOI in
+   your dashboard, update the badge near the top of this README and the
+   `identifiers.value` field in `CITATION.cff`. Commit and push; from then
+   on the citation widget on GitHub will resolve the DOI correctly.
+
+For subsequent versions (e.g., a `v1.0.0` release after the paper is
+accepted), simply tag and publish; Zenodo creates a per-version DOI and
+updates the concept DOI to point at the latest archive.
 
 ## License
 

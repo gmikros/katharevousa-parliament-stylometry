@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite both the software
+  itself (this repository) and the accompanying paper (see preferred-citation).
+title: >-
+  Computational Stylistics of Post-Junta Greek Parliamentary Questions:
+  Analysis Pipeline
+abstract: >-
+  Code accompanying the Digital Scholarship in the Humanities paper "Computational
+  Stylistics of Post-Junta Greek Parliamentary Questions: Katharevousa, Party
+  Style, and Democratic Reconstruction (1976-1977)" by Mikros and Fitsilis. The
+  repository implements a targeted hybrid Modern-Greek (spaCy el_core_news_lg) /
+  Ancient-Greek (Stanza grc PROIEL) NLP pipeline for OCR-derived Katharevousa
+  parliamentary text, the fourteen-marker Katharevousa register index, the
+  party-level Kruskal-Wallis battery, the BERTopic topic-modelling configuration
+  with GPT-4o-mini Greek topic labels, the GPT-4o sentiment and emotion
+  classifier with its blind-annotation Tkinter validation tool, and the appendix
+  builders that emit Word-format Tables A1-A5, Tables B1-B2, and Tables C1-C4.
+type: software
+authors:
+  - given-names: George
+    family-names: Mikros
+    affiliation: >-
+      College of Humanities and Social Sciences, Hamad Bin Khalifa University,
+      Doha, Qatar
+    orcid: "https://orcid.org/0000-0002-4093-5973"
+  - given-names: Fotios
+    family-names: Fitsilis
+    affiliation: Universidad Austral, Buenos Aires, Argentina
+    orcid: "https://orcid.org/0000-0003-1531-4128"
+version: 0.1.0
+date-released: "2026-04-27"
+license: MIT
+repository-code: https://github.com/gmikros/katharevousa-parliament-stylometry
+url: https://github.com/gmikros/katharevousa-parliament-stylometry
+keywords:
+  - digital humanities
+  - computational stylistics
+  - historical NLP
+  - Katharevousa
+  - Greek
+  - Hellenic Parliament
+  - parliamentary questions
+  - stylometry
+  - topic modeling
+  - sentiment analysis
+  - Universal Dependencies
+  - hybrid pipeline
+  - spaCy
+  - Stanza
+identifiers:
+  # Concept DOI from Zenodo. Leave the placeholder until the first GitHub
+  # release has been archived by Zenodo (see README, "Citing this software"),
+  # then replace the value (e.g. 10.5281/zenodo.0000000) and push.
+  - type: doi
+    value: "10.5281/zenodo.PLACEHOLDER"
+    description: >-
+      Zenodo concept DOI (always resolves to the latest archived version)
+preferred-citation:
+  type: article
+  title: >-
+    Computational Stylistics of Post-Junta Greek Parliamentary Questions:
+    Katharevousa, Party Style, and Democratic Reconstruction (1976-1977)
+  authors:
+    - given-names: George
+      family-names: Mikros
+      affiliation: >-
+        College of Humanities and Social Sciences, Hamad Bin Khalifa University,
+        Doha, Qatar
+      orcid: "https://orcid.org/0000-0002-4093-5973"
+    - given-names: Fotios
+      family-names: Fitsilis
+      affiliation: Universidad Austral, Buenos Aires, Argentina
+      orcid: "https://orcid.org/0000-0003-1531-4128"
+  journal: Digital Scholarship in the Humanities
+  year: 2026
+  status: in-preparation
