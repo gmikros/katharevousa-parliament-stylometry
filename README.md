@@ -1,14 +1,7 @@
 # Computational Stylistics of Post-Junta Greek Parliamentary Questions
 
-<!--
-  Once Zenodo has minted a DOI for this repository, replace the line below
-  with the badge produced at https://zenodo.org/account/settings/github/
-  (it looks like:
-     [![DOI](https://zenodo.org/badge/<repo-id>.svg)](https://doi.org/10.5281/zenodo.<id>)
-  ).
--->
-
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19827528.svg)](https://doi.org/10.5281/zenodo.19827528)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Code accompanying:
 
@@ -206,34 +199,34 @@ Post-Junta Greek Parliamentary Questions: Katharevousa, Party Style, and
 Democratic Reconstruction (1976-1977). Digital Scholarship in the Humanities.
 ```
 
-The Zenodo DOI is minted automatically the first time a release is published
-on GitHub with the [Zenodo-GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
-enabled. Until that release is created, the DOI in this README and in
-`CITATION.cff` is a literal placeholder (`10.5281/zenodo.19827528`); see
-the *Releases and DOIs* section below for the one-time setup.
+The DOI above is the **concept DOI** issued by Zenodo when this repository
+was first archived. It always resolves to the most recent archived version,
+so the citation snippets remain valid as new versions are released. Each
+individual release additionally has its own version-specific DOI, listed on
+the corresponding Zenodo record.
 
-## Releases and DOIs
+## Releases and versioning
 
-The repository is configured for the standard Zenodo workflow:
+The repository is archived on Zenodo via its [GitHub integration](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content);
+each GitHub release triggers a new Zenodo deposit with a per-version DOI
+and updates the concept DOI to point at the latest archive.
 
-1. **One-time Zenodo activation.** Sign in at [zenodo.org/account/settings/github/](https://zenodo.org/account/settings/github/)
-   with the GitHub account that owns this repository, locate
-   `katharevousa-parliament-stylometry` in the list, and toggle it ON. This
-   tells Zenodo to listen for GitHub releases and archive each one.
-2. **Create a GitHub release.** On
-   [github.com/gmikros/katharevousa-parliament-stylometry/releases/new](https://github.com/gmikros/katharevousa-parliament-stylometry/releases/new),
-   tag the release `v0.1.0` (matching the value in `CITATION.cff`), use the
-   v0.1.0 entry in `CHANGELOG.md` as the release notes, and click **Publish
-   release**. Zenodo archives the release within roughly a minute and mints
-   a permanent DOI.
-3. **Update the placeholder DOIs.** Once Zenodo shows the minted DOI in
-   your dashboard, update the badge near the top of this README and the
-   `identifiers.value` field in `CITATION.cff`. Commit and push; from then
-   on the citation widget on GitHub will resolve the DOI correctly.
+Current releases:
 
-For subsequent versions (e.g., a `v1.0.0` release after the paper is
-accepted), simply tag and publish; Zenodo creates a per-version DOI and
-updates the concept DOI to point at the latest archive.
+| Version | Date | Status | Notes |
+|---------|------|--------|-------|
+| v0.1.0 | 2026-04-27 | Latest | Initial public release accompanying the DSH submission. See [CHANGELOG.md](CHANGELOG.md). |
+
+Future versions (e.g., v1.0.0 on paper acceptance) follow the same workflow:
+
+1. Update the `version` and `date-released` fields in `CITATION.cff`.
+2. Add a corresponding entry to `CHANGELOG.md`.
+3. Commit, push, and create a GitHub release with the matching tag.
+
+Zenodo archives the release within roughly a minute and mints the new
+version-specific DOI automatically. The badge above and the *Cite this
+repository* widget on GitHub continue to resolve correctly without further
+intervention.
 
 ## License
 
