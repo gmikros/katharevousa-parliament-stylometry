@@ -1,0 +1,25 @@
+# Normalise text files to LF line endings in the repository, while letting
+# git check out the platform-native form on each working tree. This avoids
+# the spurious "LF will be replaced by CRLF" warnings on Windows when the
+# file content is otherwise unchanged.
+* text=auto eol=lf
+
+# Source code -- always LF
+*.py    text eol=lf
+*.md    text eol=lf
+*.cff   text eol=lf
+*.txt   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.json  text eol=lf
+
+# Binary / Office files: never alter
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.pdf   binary
+*.docx  binary
+*.xlsx  binary
+*.xls   binary
+*.zip   binary
